@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zh.yibnigj.cn/sitemap.xml
